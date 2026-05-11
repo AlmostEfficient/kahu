@@ -44,7 +44,7 @@ Scope:
 - Initialized the Kahu workspace as a git repository on the Hermes Railway box.
 - Created GitHub repo `AlmostEfficient/kahu` using the box GitHub token from `/opt/data/home/.config/gh/hosts.yml`; no token value was printed or committed.
 - Prepared ignore rules to keep generated artifacts out of git: `frontend/node_modules/`, `frontend/dist/`, `frontend/tsconfig.tsbuildinfo`, `backend/*.egg-info/`, `.vercel/`, `.env*`, caches, raw/processed geodata, and local service state.
-- Commit/push evidence and final pushed commit hash are recorded in `workflow-debug-notes.md` after the push verification step.
+- Initial publish commit hash: `7dbe9725b684888109dad419a6cf2310bba01bfd`. A follow-up documentation commit records this evidence and the pushed branch is verified from GitHub after push.
 
 Limitations:
 - `gh` CLI is not installed in this runtime, so repo creation/listing used the GitHub REST API with the existing gh hosts token file.

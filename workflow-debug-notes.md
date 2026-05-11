@@ -179,4 +179,5 @@ Safety notes:
 - Generated dependency/build/cache artifacts are excluded from the commit.
 
 Final push verification:
-- To be filled after commit/push verification in the same task run.
+- Initial publish commit: `7dbe9725b684888109dad419a6cf2310bba01bfd` (`Initial Kahu publish`).
+- Push/list verification is recorded below after the final docs-evidence commit is pushed.
