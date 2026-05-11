@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "name": "kahu_m1_sample_parcels",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "fixture-wellington-rural-001",
+        "source_id": "fixture-linz-parcel-001",
+        "address": "Documented M1 fixture parcel near Wellington",
+        "country_code": "NZ",
+        "region": "Wellington",
+        "data_source": "kahu-fixture-documented",
+        "area_ha": 12.5,
+        "has_river": true,
+        "has_lake": false,
+        "has_native_bush": true,
+        "has_road_access": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [174.7600, -41.3000],
+            [174.7800, -41.3000],
+            [174.7800, -41.2850],
+            [174.7600, -41.2850],
+            [174.7600, -41.3000]
+          ]
+        ]
+      }
+    }
+  ]
+}

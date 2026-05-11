@@ -1,0 +1,21 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: kahu-postgis
+    environment:
+      POSTGRES_DB: kahu
+      POSTGRES_USER: kahu
+      POSTGRES_PASSWORD: kahu_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - kahu-postgis-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kahu -d kahu"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  kahu-postgis-data:

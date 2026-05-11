@@ -1,0 +1,11 @@
+{
+  "buildCommand": "bun run build",
+  "outputDirectory": "dist",
+  "installCommand": "bun install --frozen-lockfile",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/health", "destination": "/api/health" },
+    { "source": "/parcels", "destination": "/api/parcels" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,34 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Bun / JS
+node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+bun.lockb
+package-lock.json
+npm-debug.log*
+
+# Build / package metadata
+*.egg-info/
+.vercel/
+
+# Generated geodata
+data/raw/
+data/processed/
+*.gpkg
+*.geojsonl
+*.pmtiles
+
+# Local services
+postgres-data/
